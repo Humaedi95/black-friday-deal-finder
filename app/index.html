@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSleuth — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="41 real Black Friday and Cyber Monday deals, checked 27 Nov 2026, with an honest verdict on each one.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1><span class="mark">DealSleuth</span> — Black Friday 2026</h1>
+    <p class="tagline">Real deals, checked by hand, with an honest verdict on each one.</p>
+    <p class="meta-line">Prices checked 27 Nov 2026, 13:51 WIB · Black Friday 27 Nov · Cyber Monday 30 Nov 2026</p>
+    <div class="stats">
+      <div class="stat"><div class="num" id="stat-deals">–</div><div class="lbl">Deals checked</div></div>
+      <div class="stat"><div class="num" id="stat-avg">–</div><div class="lbl">Average discount</div></div>
+      <div class="stat"><div class="num" id="stat-biggest">–</div><div class="lbl">Biggest saving</div><div class="sub" id="stat-biggest-name"></div></div>
+      <div class="stat"><div class="num" id="stat-newlows">–</div><div class="lbl">New lows</div><div class="sub">lowest price seen this year</div></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="method"><strong>How we checked:</strong> every price on this page was read on 27 Nov 2026 at the store named on its card, or in the deals roundup named as its source. The discount is computed from the two prices shown. Prices can change — always confirm at checkout before you buy.</p>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="control grow">
+      <label for="search">Search</label>
+      <input id="search" type="search" placeholder="Try “watch”, “OLED”, “air fryer”…">
+    </div>
+    <div class="control">
+      <label for="category">Category</label>
+      <select id="category"></select>
+    </div>
+    <div class="control">
+      <label for="store">Store</label>
+      <select id="store"></select>
+    </div>
+    <div class="control">
+      <label for="min-discount">Min. discount</label>
+      <select id="min-discount"></select>
+    </div>
+    <div class="control">
+      <label for="verdict">Verdict</label>
+      <select id="verdict"></select>
+    </div>
+    <div class="control">
+      <label for="sort">Sort by</label>
+      <select id="sort"></select>
+    </div>
+    <button class="reset" id="reset" type="button">Reset</button>
+  </section>
+
+  <div class="result-line">
+    <span id="result-count">Loading deals…</span>
+    <span class="legend"><b class="lg-new">NEW LOW</b> lowest this year · <b class="lg-strong">STRONG DEAL</b> real saving · <b class="lg-routine">ROUTINE SALE</b> fair price · <b class="lg-weak">WEAK DEAL</b> small cut</span>
+  </div>
+
+  <section class="deal-grid" id="deal-grid" aria-live="polite"></section>
+
+  <footer>
+    <h2>About the verdicts</h2>
+    <p><strong>NEW LOW</strong> — the lowest price we have seen for this product this year. <strong>STRONG DEAL</strong> — a genuine saving on a good price. <strong>ROUTINE SALE</strong> — a fair price, but not a record low; the same price appeared before. <strong>WEAK DEAL</strong> — a small cut, often on a price that was raised first; waiting usually pays.</p>
+    <p>DealSleuth is an independent deal finder built for Black Friday 2026. Product names and store names belong to their owners. Links open the product at the store named. This page loads nothing from the network and works offline.</p>
+  </footer>
+</main>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
